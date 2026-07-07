@@ -1,0 +1,24 @@
+{
+  "name": "gambling-bot",
+  "version": "2.0.0",
+  "description": "Discord Gambling Bot with Economy, Mini-Games, and Shop",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "test": "node -c bot.js && node -c commands/economy.js && node -c commands/games.js && node -c commands/games2.js && node -c commands/shop.js && node -c commands/utility.js && node -c commands/admin.js && node -c commands/social.js && node -c commands/registry.js && node -c commands/afk.js && node -c database.js && node -c utils/helpers.js"
+  },
+  "keywords": [
+    "discord",
+    "gambling",
+    "bot",
+    "economy",
+    "games"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "discord.js": "^14.26.4"
+  }
+}
