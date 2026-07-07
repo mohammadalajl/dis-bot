@@ -1,0 +1,15 @@
+{
+  "token": "MTUyMzYwOTYzNDg3ODAwMTIwMg.GxYk-p.-Lfpd9gVObkZkcbMs66JCD2Rj6Vay0BO4RZhlg",
+  "clientId": "1523609634878001202",
+  "guildId": null,
+  "colors": {
+    "success": 65280,
+    "error": 16711680,
+    "economy": 15844367,
+    "game": 10184246,
+    "shop": 15105570,
+    "info": 3447003,
+    "daily": 65280,
+    "rob": 15200316
+  }
+}
